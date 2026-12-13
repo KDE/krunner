@@ -10,6 +10,8 @@
 #include <QIcon>
 #include <QSet>
 
+#include <KConfigGroup>
+
 #include <KRunner/RunnerManager>
 
 #include "resultsmodel.h"

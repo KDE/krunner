@@ -14,6 +14,7 @@
 
 #include "krunner_export.h"
 
+class QDebug;
 class QIcon;
 class QVariant;
 

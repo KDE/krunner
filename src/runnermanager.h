@@ -21,6 +21,7 @@
 #include <memory>
 
 class KConfigGroup;
+class QMimeData;
 namespace KRunner
 {
 class AbstractRunnerTest;

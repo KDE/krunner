@@ -11,8 +11,8 @@
 
 #include "runnerresultsmodel_p.h"
 
-#include <QIdentityProxyModel>
 #include <QPointer>
+#include <QSortFilterProxyModel>
 
 #include <KConfigGroup>
 #include <KDescendantsProxyModel>
@@ -20,7 +20,6 @@
 #include <KRunner/AbstractRunner>
 #include <QTimer>
 #include <cmath>
-#include <qsortfilterproxymodel.h>
 
 using namespace KRunner;
 

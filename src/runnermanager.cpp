@@ -9,10 +9,8 @@
 
 #include "runnermanager.h"
 
-#include <QCoreApplication>
-#include <QDir>
+#include <QDateTime>
 #include <QElapsedTimer>
-#include <QMutableListIterator>
 #include <QPointer>
 #include <QRegularExpression>
 #include <QStandardPaths>

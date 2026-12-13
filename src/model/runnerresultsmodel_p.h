@@ -8,12 +8,13 @@
 
 #pragma once
 
-#include <KConfigGroup>
 #include <QAbstractItemModel>
 #include <QHash>
 #include <QString>
 
 #include <KRunner/QueryMatch>
+
+class KConfigGroup;
 
 namespace KRunner
 {

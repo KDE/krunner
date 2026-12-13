@@ -9,12 +9,7 @@
 
 #include <QPointer>
 #include <QReadWriteLock>
-#include <QRegularExpression>
 #include <QSharedData>
-#include <QUrl>
-
-#include <KConfigGroup>
-#include <KShell>
 
 #include "abstractrunner.h"
 #include "abstractrunner_p.h"

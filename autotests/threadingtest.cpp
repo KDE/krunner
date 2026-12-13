@@ -5,6 +5,7 @@
 #include <KRunner/AbstractRunnerTest>
 #include <KRunner/RunnerManager>
 #include <QSignalSpy>
+#include <QStandardPaths>
 #include <QTest>
 #include <memory>
 

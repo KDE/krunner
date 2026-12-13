@@ -25,7 +25,6 @@
 class KConfigGroup;
 class QMimeData;
 class QRegularExpression;
-class QIcon;
 
 /*!
  * \namespace KRunner

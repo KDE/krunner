@@ -9,7 +9,7 @@
 #include <KPluginMetaData>
 #include <KRunner/AbstractRunner>
 #include <KRunner/RunnerManager>
-#include <QStandardPaths>
+#include <QFileInfo>
 
 #include <QSignalSpy>
 #include <QTest>
@@ -18,6 +18,7 @@
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
 #include <QDBusServiceWatcher>
+#include <QEventLoop>
 #include <QProcess>
 #include <QTimer>
 #endif

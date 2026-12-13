@@ -13,8 +13,11 @@
 #include <QDBusMessage>
 #include <QDBusMetaType>
 #include <QDBusPendingReply>
+#include <QDBusReply>
 #include <QGuiApplication>
 #include <QIcon>
+#include <QImage>
+#include <QRegularExpression>
 #include <set>
 
 #include <KWaylandExtras>

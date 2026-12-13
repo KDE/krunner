@@ -8,14 +8,11 @@
 #include "abstractrunner.h"
 #include "abstractrunner_p.h"
 
-#include <QHash>
-#include <QIcon>
 #include <QMimeData>
 #include <QRegularExpression>
 #include <QTimer>
 
 #include <KConfigGroup>
-#include <KLocalizedString>
 #include <KSharedConfig>
 
 namespace KRunner

@@ -10,9 +10,10 @@
 
 #include "dbusutils_p.h"
 #include <QHash>
-#include <QImage>
 #include <QList>
 #include <QSet>
+
+class QImage;
 
 namespace KRunner
 {
