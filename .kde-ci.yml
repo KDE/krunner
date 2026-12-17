@@ -7,7 +7,6 @@ Dependencies:
     'frameworks/extra-cmake-modules': '@same'
     'frameworks/kconfig': '@same'
     'frameworks/kcoreaddons': '@same'
-    'frameworks/threadweaver': '@same'
     'frameworks/ki18n': '@same'
     'frameworks/kitemmodels': '@same'
     'frameworks/kwindowsystem': '@same'
