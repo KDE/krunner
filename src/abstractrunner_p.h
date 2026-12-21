@@ -2,6 +2,9 @@
     SPDX-FileCopyrightText: 2020-2023 Alexander Lohnau <alexander.lohnau@gmx.de>
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
+
+#pragma once
+
 #include "abstractrunner.h"
 #include "runnersyntax.h"
 #include <QReadWriteLock>

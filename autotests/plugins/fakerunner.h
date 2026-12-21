@@ -3,6 +3,8 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
+#pragma once
+
 #include <KRunner/AbstractRunner>
 #include <KRunner/Action>
 #include <QEventLoop>
