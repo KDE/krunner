@@ -16,3 +16,4 @@ Options:
  require-passing-tests-on: ['Linux', 'FreeBSD']
  cppcheck-ignore-files: ['templates/']
  run-installed-library-check-on: ['@all']
+ enable-ubsan: True
